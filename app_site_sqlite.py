@@ -28,6 +28,7 @@ st.set_page_config(
 APP_DIR = Path(__file__).resolve().parent
 DB_URL = "https://github.com/loickmbemba6-dev/SPACE_OBSERVATORY_V2/releases/download/v1.0.0/supernovae_complet.db"
 DB_FILE = Path(__file__).resolve().parent / "supernovae_complet.db"
+ROCHESTER_DB_FILE = Path(r"D:\openSN_V3\rochester_2023_2026.sqlite")
 # Optional override for deployment or a different local location:
 # set SPACE_OBSERVATORY_DB=D:\\path\\to\\supernovae_complet.db
 import os
